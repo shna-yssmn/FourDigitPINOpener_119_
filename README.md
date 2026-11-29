@@ -16,7 +16,7 @@ Team Members
 5. SANHA M – 112
 6. YASMOON BIKRAV – 124
 
-1. Problem Statement
+1.Problem Statement
 
 This project is based on a four-digit padlock. The user enters a  PIN Number, and the program tries to find it by checking different combinations.
 
