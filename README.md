@@ -65,7 +65,7 @@ Number of attempts: 43
 
 The following screenshots will be added:
 
-- ![Program execution](screenshots/program_execution.png)
+
 - ![Testing with PIN 0042](screenshots/output_0042.png)
 - ![Testing with PIN 0000](screenshots/output_0000.png)
 - ![Testing with PIN 9999](screenshots/output_9999.png)
