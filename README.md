@@ -7,7 +7,7 @@ Microproject: 2
 College: MEA Engineering College, Perinthalmanna
 Academic Year: 2026–27
 
-Team Members
+Team Members:
 
 1. SHANA YASMIN M – 119
 2. NIHALA JABIN MK – 98
